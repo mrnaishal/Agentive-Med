@@ -1,0 +1,621 @@
+@prefix : <https://example.org/foodkg#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Acetic_Acid a :Nutrient ;
+    rdfs:label "Acetic acid"@en ;
+    skos:prefLabel "Acetic acid" ;
+    :fda_id 1026 .
+
+:Alanine a :Nutrient ;
+    rdfs:label "Alanine"@en ;
+    skos:prefLabel "Alanine" ;
+    :fda_id 1222 .
+
+:Alcohol_Ethyl a :Nutrient ;
+    rdfs:label "Alcohol"@en,
+        "Alcohol, ethyl"@en ;
+    vaem:acronym "ethyl" ;
+    skos:prefLabel "Alcohol" ;
+    :fda_id 1018 .
+
+:Arginine a :Nutrient ;
+    rdfs:label "Arginine"@en ;
+    skos:prefLabel "Arginine" ;
+    :fda_id 1220 .
+
+:Ash a :Nutrient ;
+    rdfs:label "Ash"@en ;
+    skos:prefLabel "Ash" ;
+    :fda_id 1007 .
+
+:Aspartic_Acid a :Nutrient ;
+    rdfs:label "Aspartic acid"@en ;
+    skos:prefLabel "Aspartic acid" ;
+    :fda_id 1223 .
+
+:Beta_Glucans a :Nutrient ;
+    rdfs:label "Beta-glucans"@en ;
+    skos:prefLabel "Beta-glucans" ;
+    :fda_id 1068 .
+
+:Biotin a :Nutrient ;
+    rdfs:label "Biotin"@en ;
+    skos:prefLabel "Biotin" ;
+    :fda_id 1176 .
+
+:Caffeine a :Nutrient ;
+    rdfs:label "Caffeine"@en ;
+    skos:prefLabel "Caffeine" ;
+    :fda_id 1057 .
+
+:Calcium_Ca a :Nutrient ;
+    rdfs:label "Calcium"@en,
+        "Calcium, Ca"@en ;
+    vaem:acronym "Ca" ;
+    skos:prefLabel "Calcium" ;
+    :fda_id 1087 .
+
+:Carbohydrate_Difference a :Nutrient ;
+    rdfs:label "Carbohydrate"@en,
+        "Carbohydrate, by difference"@en ;
+    skos:prefLabel "Carbohydrate" ;
+    :fda_id 1005 .
+
+:Carbohydrate_Other a :Nutrient ;
+    rdfs:label "Carbohydrate"@en,
+        "Carbohydrate, other"@en ;
+    vaem:acronym "other" ;
+    skos:prefLabel "Carbohydrate" ;
+    :fda_id 1072 .
+
+:Carotene_Beta a :Nutrient ;
+    rdfs:label "Carotene"@en,
+        "Carotene, beta"@en ;
+    vaem:acronym "beta" ;
+    skos:prefLabel "Carotene" ;
+    :fda_id 1107 .
+
+:Chlorine_Cl a :Nutrient ;
+    rdfs:label "Chlorine"@en,
+        "Chlorine, Cl"@en ;
+    vaem:acronym "Cl" ;
+    skos:prefLabel "Chlorine" ;
+    :fda_id 1088 .
+
+:Cholesterol a :Nutrient ;
+    rdfs:label "Cholesterol"@en ;
+    skos:prefLabel "Cholesterol" ;
+    :fda_id 1253 .
+
+:Choline a :Nutrient ;
+    rdfs:label "Choline"@en,
+        "Choline, from phosphotidyl choline"@en ;
+    skos:prefLabel "Choline" ;
+    :fda_id 1196 .
+
+:Choline_Total a :Nutrient ;
+    rdfs:label "Choline"@en,
+        "Choline, total"@en ;
+    vaem:acronym "total" ;
+    skos:prefLabel "Choline" ;
+    :fda_id 1180 .
+
+:Chromium_Cr a :Nutrient ;
+    rdfs:label "Chromium"@en,
+        "Chromium, Cr"@en ;
+    vaem:acronym "Cr" ;
+    skos:prefLabel "Chromium" ;
+    :fda_id 1096 .
+
+:Copper_Cu a :Nutrient ;
+    rdfs:label "Copper"@en,
+        "Copper, Cu"@en ;
+    vaem:acronym "Cu" ;
+    skos:prefLabel "Copper" ;
+    :fda_id 1098 .
+
+:Cysteine a :Nutrient ;
+    rdfs:label "Cysteine"@en ;
+    skos:prefLabel "Cysteine" ;
+    :fda_id 1232 .
+
+:Cystine a :Nutrient ;
+    rdfs:label "Cystine"@en ;
+    skos:prefLabel "Cystine" ;
+    :fda_id 1216 .
+
+:Energy a :Nutrient ;
+    rdfs:label "Energy"@en ;
+    skos:prefLabel "Energy" ;
+    :fda_id 1008,
+        1062 .
+
+:Epigallocatechin_3_Gallate a :Nutrient ;
+    rdfs:label "Epigallocatechin-3-gallate"@en ;
+    skos:prefLabel "Epigallocatechin-3-gallate" ;
+    :fda_id 1368 .
+
+:Fatty_Acids_Monounsaturated a :Nutrient ;
+    rdfs:label "Fatty acids"@en,
+        "Fatty acids, total monounsaturated"@en ;
+    skos:prefLabel "Fatty acids" ;
+    :fda_id 1292 .
+
+:Fatty_Acids_Polyunsaturated a :Nutrient ;
+    rdfs:label "Fatty acids"@en,
+        "Fatty acids, total polyunsaturated"@en ;
+    skos:prefLabel "Fatty acids" ;
+    :fda_id 1293 .
+
+:Fatty_Acids_Saturated a :Nutrient ;
+    rdfs:label "Fatty acids"@en,
+        "Fatty acids, total saturated"@en ;
+    skos:prefLabel "Fatty acids" ;
+    :fda_id 1258 .
+
+:Fatty_Acids_Trans a :Nutrient ;
+    rdfs:label "Fatty acids"@en,
+        "Fatty acids, total trans"@en ;
+    skos:prefLabel "Fatty acids" ;
+    :fda_id 1257 .
+
+:Fiber_Dietary a :Nutrient ;
+    rdfs:label "Fiber"@en,
+        "Fiber, total dietary"@en ;
+    skos:prefLabel "Fiber" ;
+    :fda_id 1079 .
+
+:Fiber_Insoluble a :Nutrient ;
+    rdfs:label "Fiber"@en,
+        "Fiber, insoluble"@en ;
+    skos:prefLabel "Fiber" ;
+    :fda_id 1084 .
+
+:Fiber_Soluble a :Nutrient ;
+    rdfs:label "Fiber"@en,
+        "Fiber, soluble"@en ;
+    skos:prefLabel "Fiber" ;
+    :fda_id 1082 .
+
+:Fluoride_F a :Nutrient ;
+    rdfs:label "Fluoride"@en,
+        "Fluoride, F"@en ;
+    vaem:acronym "F" ;
+    skos:prefLabel "Fluoride" ;
+    :fda_id 1099 .
+
+:Folate_DFE a :Nutrient ;
+    rdfs:label "Folate"@en,
+        "Folate, DFE"@en ;
+    vaem:acronym "DFE" ;
+    skos:prefLabel "Folate" ;
+    :fda_id 1190 .
+
+:Folate_Food a :Nutrient ;
+    rdfs:label "Folate"@en,
+        "Folate, food"@en ;
+    vaem:acronym "food" ;
+    skos:prefLabel "Folate" ;
+    :fda_id 1187 .
+
+:Folate_Total a :Nutrient ;
+    rdfs:label "Folate"@en,
+        "Folate, total"@en ;
+    vaem:acronym "total" ;
+    skos:prefLabel "Folate" ;
+    :fda_id 1177 .
+
+:Folic_Acid a :Nutrient ;
+    rdfs:label "Folic acid"@en ;
+    skos:prefLabel "Folic acid" ;
+    :fda_id 1186 .
+
+:FoodItem a owl:Class ;
+    rdfs:label "Food Item"@en .
+
+:Fructose a :Nutrient ;
+    rdfs:label "Fructose"@en ;
+    skos:prefLabel "Fructose" ;
+    :fda_id 1012 .
+
+:Glucose a :Nutrient ;
+    rdfs:label "Glucose"@en ;
+    skos:prefLabel "Glucose" ;
+    :fda_id 1011 .
+
+:Glutamic_Acid a :Nutrient ;
+    rdfs:label "Glutamic acid"@en ;
+    skos:prefLabel "Glutamic acid" ;
+    :fda_id 1224 .
+
+:Glutamine a :Nutrient ;
+    rdfs:label "Glutamine"@en ;
+    skos:prefLabel "Glutamine" ;
+    :fda_id 1233 .
+
+:Glycine a :Nutrient ;
+    rdfs:label "Glycine"@en ;
+    skos:prefLabel "Glycine" ;
+    :fda_id 1225 .
+
+:Histidine a :Nutrient ;
+    rdfs:label "Histidine"@en ;
+    skos:prefLabel "Histidine" ;
+    :fda_id 1221 .
+
+:Inositol a :Nutrient ;
+    rdfs:label "Inositol"@en ;
+    skos:prefLabel "Inositol" ;
+    :fda_id 1181 .
+
+:Inulin a :Nutrient ;
+    rdfs:label "Inulin"@en ;
+    skos:prefLabel "Inulin" ;
+    :fda_id 1403 .
+
+:Iodine_I a :Nutrient ;
+    rdfs:label "Iodine"@en,
+        "Iodine, I"@en ;
+    vaem:acronym "I" ;
+    skos:prefLabel "Iodine" ;
+    :fda_id 1100 .
+
+:Iron_Fe a :Nutrient ;
+    rdfs:label "Iron"@en,
+        "Iron, Fe"@en ;
+    vaem:acronym "Fe" ;
+    skos:prefLabel "Iron" ;
+    :fda_id 1089 .
+
+:Isoleucine a :Nutrient ;
+    rdfs:label "Isoleucine"@en ;
+    skos:prefLabel "Isoleucine" ;
+    :fda_id 1212 .
+
+:Lactic_Acid a :Nutrient ;
+    rdfs:label "Lactic acid"@en ;
+    skos:prefLabel "Lactic acid" ;
+    :fda_id 1038 .
+
+:Lactose a :Nutrient ;
+    rdfs:label "Lactose"@en ;
+    skos:prefLabel "Lactose" ;
+    :fda_id 1013 .
+
+:Leucine a :Nutrient ;
+    rdfs:label "Leucine"@en ;
+    skos:prefLabel "Leucine" ;
+    :fda_id 1213 .
+
+:Lignin a :Nutrient ;
+    rdfs:label "Lignin"@en ;
+    skos:prefLabel "Lignin" ;
+    :fda_id 1080 .
+
+:Lutein_Zeaxanthin a :Nutrient ;
+    rdfs:label "Lutein + zeaxanthin"@en ;
+    skos:prefLabel "Lutein + zeaxanthin" ;
+    :fda_id 1123 .
+
+:Lysine a :Nutrient ;
+    rdfs:label "Lysine"@en ;
+    skos:prefLabel "Lysine" ;
+    :fda_id 1214 .
+
+:Magnesium_Mg a :Nutrient ;
+    rdfs:label "Magnesium"@en,
+        "Magnesium, Mg"@en ;
+    vaem:acronym "Mg" ;
+    skos:prefLabel "Magnesium" ;
+    :fda_id 1090 .
+
+:Manganese_Mn a :Nutrient ;
+    rdfs:label "Manganese"@en,
+        "Manganese, Mn"@en ;
+    vaem:acronym "Mn" ;
+    skos:prefLabel "Manganese" ;
+    :fda_id 1101 .
+
+:Methionine a :Nutrient ;
+    rdfs:label "Methionine"@en ;
+    skos:prefLabel "Methionine" ;
+    :fda_id 1215 .
+
+:Molybdenum_Mo a :Nutrient ;
+    rdfs:label "Molybdenum"@en,
+        "Molybdenum, Mo"@en ;
+    vaem:acronym "Mo" ;
+    skos:prefLabel "Molybdenum" ;
+    :fda_id 1102 .
+
+:Niacin a :Nutrient ;
+    rdfs:label "Niacin"@en ;
+    skos:prefLabel "Niacin" ;
+    :fda_id 1167 .
+
+:PUFA_18_2 a :Nutrient ;
+    rdfs:label "PUFA 18:2"@en ;
+    skos:prefLabel "PUFA 18:2" ;
+    :fda_id 1269 .
+
+:PUFA_18_2_N_6_C a :Nutrient ;
+    rdfs:label "PUFA 18:2 n-6 c"@en,
+        "PUFA 18:2 n-6 c,c"@en ;
+    vaem:acronym "c" ;
+    skos:prefLabel "PUFA 18:2 n-6 c" ;
+    :fda_id 1316 .
+
+:PUFA_18_3_N_C_ALA a :Nutrient ;
+    rdfs:label "PUFA 18:3 n-3 c"@en,
+        "PUFA 18:3 n-3 c,c,c (ALA)"@en ;
+    vaem:acronym "ALA" ;
+    skos:prefLabel "PUFA 18:3 n-3 c" ;
+    :fda_id 1404 .
+
+:Pantothenic_Acid a :Nutrient ;
+    rdfs:label "Pantothenic acid"@en ;
+    skos:prefLabel "Pantothenic acid" ;
+    :fda_id 1170 .
+
+:Phenylalanine a :Nutrient ;
+    rdfs:label "Phenylalanine"@en ;
+    skos:prefLabel "Phenylalanine" ;
+    :fda_id 1217 .
+
+:Phosphorus_P a :Nutrient ;
+    rdfs:label "Phosphorus"@en,
+        "Phosphorus, P"@en ;
+    vaem:acronym "P" ;
+    skos:prefLabel "Phosphorus" ;
+    :fda_id 1091 .
+
+:Potassium_K a :Nutrient ;
+    rdfs:label "Potassium"@en,
+        "Potassium, K"@en ;
+    vaem:acronym "K" ;
+    skos:prefLabel "Potassium" ;
+    :fda_id 1092 .
+
+:Proline a :Nutrient ;
+    rdfs:label "Proline"@en ;
+    skos:prefLabel "Proline" ;
+    :fda_id 1226 .
+
+:Protein a :Nutrient ;
+    rdfs:label "Protein"@en ;
+    skos:prefLabel "Protein" ;
+    :fda_id 1003 .
+
+:Retinol a :Nutrient ;
+    rdfs:label "Retinol"@en ;
+    skos:prefLabel "Retinol" ;
+    :fda_id 1105 .
+
+:Riboflavin a :Nutrient ;
+    rdfs:label "Riboflavin"@en ;
+    skos:prefLabel "Riboflavin" ;
+    :fda_id 1166 .
+
+:Ribose a :Nutrient ;
+    rdfs:label "Ribose"@en ;
+    skos:prefLabel "Ribose" ;
+    :fda_id 1081 .
+
+:SFA_10_0 a :Nutrient ;
+    rdfs:label "SFA 10:0"@en ;
+    skos:prefLabel "SFA 10:0" ;
+    :fda_id 1262 .
+
+:SFA_12_0 a :Nutrient ;
+    rdfs:label "SFA 12:0"@en ;
+    skos:prefLabel "SFA 12:0" ;
+    :fda_id 1263 .
+
+:SFA_8_0 a :Nutrient ;
+    rdfs:label "SFA 8:0"@en ;
+    skos:prefLabel "SFA 8:0" ;
+    :fda_id 1261 .
+
+:Salt_Nacl a :Nutrient ;
+    rdfs:label "Salt"@en,
+        "Salt, NaCl"@en ;
+    vaem:acronym "NaCl" ;
+    skos:prefLabel "Salt" ;
+    :fda_id 1149 .
+
+:Selenium_Se a :Nutrient ;
+    rdfs:label "Selenium"@en,
+        "Selenium, Se"@en ;
+    vaem:acronym "Se" ;
+    skos:prefLabel "Selenium" ;
+    :fda_id 1103 .
+
+:Serine a :Nutrient ;
+    rdfs:label "Serine"@en ;
+    skos:prefLabel "Serine" ;
+    :fda_id 1227 .
+
+:Sodium_Na a :Nutrient ;
+    rdfs:label "Sodium"@en,
+        "Sodium, Na"@en ;
+    vaem:acronym "Na" ;
+    skos:prefLabel "Sodium" ;
+    :fda_id 1093 .
+
+:Sorbitol a :Nutrient ;
+    rdfs:label "Sorbitol"@en ;
+    skos:prefLabel "Sorbitol" ;
+    :fda_id 1056 .
+
+:Starch a :Nutrient ;
+    rdfs:label "Starch"@en ;
+    skos:prefLabel "Starch" ;
+    :fda_id 1009 .
+
+:Sugars_Added a :Nutrient ;
+    rdfs:label "Sugars"@en,
+        "Sugars, added"@en ;
+    vaem:acronym "added" ;
+    skos:prefLabel "Sugars" ;
+    :fda_id 1235 .
+
+:Sugars_Intrinsic a :Nutrient ;
+    rdfs:label "Sugars"@en,
+        "Sugars, intrinsic"@en ;
+    skos:prefLabel "Sugars" ;
+    :fda_id 1236 .
+
+:Sugars_Total a :Nutrient ;
+    rdfs:label "Sugars"@en,
+        "Sugars, Total"@en ;
+    vaem:acronym "Total" ;
+    skos:prefLabel "Sugars" ;
+    :fda_id 1063 .
+
+:Taurine a :Nutrient ;
+    rdfs:label "Taurine"@en ;
+    skos:prefLabel "Taurine" ;
+    :fda_id 1234 .
+
+:Thiamin a :Nutrient ;
+    rdfs:label "Thiamin"@en ;
+    skos:prefLabel "Thiamin" ;
+    :fda_id 1165 .
+
+:Threonine a :Nutrient ;
+    rdfs:label "Threonine"@en ;
+    skos:prefLabel "Threonine" ;
+    :fda_id 1211 .
+
+:Total_Lipid_Fat a :Nutrient ;
+    rdfs:label "Total lipid (fat)"@en ;
+    vaem:acronym "fat" ;
+    skos:prefLabel "Total lipid (fat)" ;
+    :fda_id 1004 .
+
+:Total_Sugar_Alcohols a :Nutrient ;
+    rdfs:label "Total sugar alcohols"@en ;
+    skos:prefLabel "Total sugar alcohols" ;
+    :fda_id 1086 .
+
+:Total_Sugars a :Nutrient ;
+    rdfs:label "Total Sugars"@en ;
+    skos:prefLabel "Total Sugars" ;
+    :fda_id 2000 .
+
+:Tryptophan a :Nutrient ;
+    rdfs:label "Tryptophan"@en ;
+    skos:prefLabel "Tryptophan" ;
+    :fda_id 1210 .
+
+:Tyrosine a :Nutrient ;
+    rdfs:label "Tyrosine"@en ;
+    skos:prefLabel "Tyrosine" ;
+    :fda_id 1218 .
+
+:Valine a :Nutrient ;
+    rdfs:label "Valine"@en ;
+    skos:prefLabel "Valine" ;
+    :fda_id 1219 .
+
+:Vitamin_A a :Nutrient ;
+    rdfs:label "Vitamin A"@en ;
+    skos:prefLabel "Vitamin A" ;
+    :fda_id 2067 .
+
+:Vitamin_A_IU a :Nutrient ;
+    rdfs:label "Vitamin A"@en,
+        "Vitamin A, IU"@en ;
+    vaem:acronym "IU" ;
+    skos:prefLabel "Vitamin A" ;
+    :fda_id 1104 .
+
+:Vitamin_A_RAE a :Nutrient ;
+    rdfs:label "Vitamin A"@en,
+        "Vitamin A, RAE"@en ;
+    vaem:acronym "RAE" ;
+    skos:prefLabel "Vitamin A" ;
+    :fda_id 1106 .
+
+:Vitamin_B_12 a :Nutrient ;
+    rdfs:label "Vitamin B-12"@en ;
+    skos:prefLabel "Vitamin B-12" ;
+    :fda_id 1178 .
+
+:Vitamin_B_6 a :Nutrient ;
+    rdfs:label "Vitamin B-6"@en ;
+    skos:prefLabel "Vitamin B-6" ;
+    :fda_id 1175 .
+
+:Vitamin_C_Ascorbic a :Nutrient ;
+    rdfs:label "Vitamin C"@en,
+        "Vitamin C, total ascorbic acid"@en ;
+    skos:prefLabel "Vitamin C" ;
+    :fda_id 1162 .
+
+:Vitamin_D2_Ergocalciferol a :Nutrient ;
+    rdfs:label "Vitamin D2 (ergocalciferol)"@en ;
+    skos:prefLabel "Vitamin D2 (ergocalciferol)" ;
+    :fda_id 1111 .
+
+:Vitamin_D3_Cholecalciferol a :Nutrient ;
+    rdfs:label "Vitamin D3 (cholecalciferol)"@en ;
+    skos:prefLabel "Vitamin D3 (cholecalciferol)" ;
+    :fda_id 1112 .
+
+:Vitamin_D_D2_D3 a :Nutrient ;
+    rdfs:label "Vitamin D (D2 + D3)"@en,
+        "Vitamin D (D2 + D3), International Units"@en ;
+    skos:prefLabel "Vitamin D (D2 + D3)" ;
+    :fda_id 1110 .
+
+:Vitamin_D_D2_D3_D2_D3 a :Nutrient ;
+    rdfs:label "Vitamin D (D2 + D3)"@en ;
+    skos:prefLabel "Vitamin D (D2 + D3)" ;
+    :fda_id 1114 .
+
+:Vitamin_E a :Nutrient ;
+    rdfs:label "Vitamin E"@en ;
+    skos:prefLabel "Vitamin E" ;
+    :fda_id 1158,
+        2068 .
+
+:Vitamin_E_Alpha_Tocopherol a :Nutrient ;
+    rdfs:label "Vitamin E (alpha-tocopherol)"@en ;
+    skos:prefLabel "Vitamin E (alpha-tocopherol)" ;
+    :fda_id 1109 .
+
+:Vitamin_E_Label_Entry_Primarily a :Nutrient ;
+    rdfs:label "Vitamin E (label entry primarily)"@en ;
+    skos:prefLabel "Vitamin E (label entry primarily)" ;
+    :fda_id 1124 .
+
+:Vitamin_K_Phylloquinone a :Nutrient ;
+    rdfs:label "Vitamin K (phylloquinone)"@en ;
+    skos:prefLabel "Vitamin K (phylloquinone)" ;
+    :fda_id 1185 .
+
+:Water a :Nutrient ;
+    rdfs:label "Water"@en ;
+    skos:prefLabel "Water" ;
+    :fda_id 1051 .
+
+:Xylitol a :Nutrient ;
+    rdfs:label "Xylitol"@en ;
+    skos:prefLabel "Xylitol" ;
+    :fda_id 1078 .
+
+:Zinc_Zn a :Nutrient ;
+    rdfs:label "Zinc"@en,
+        "Zinc, Zn"@en ;
+    vaem:acronym "Zn" ;
+    skos:prefLabel "Zinc" ;
+    :fda_id 1095 .
+
+:Nutrient a owl:Class ;
+    rdfs:label "Nutrient"@en .
+
